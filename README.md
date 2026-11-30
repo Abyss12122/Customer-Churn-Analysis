@@ -16,9 +16,15 @@ Exploratory data analysis, customer segmentation, and statistical hypothesis tes
 - **Internet Service:** Fiber-optic users churn at **41.89%** (1,297 / 3,096), more than double DSL users (**18.96%**) and non-internet users (**7.40%**).
 - **Payment Method:** Electronic-check payers show the highest churn at **45.29%** (1,071 / 2,365), compared to **15.24%–19.11%** for automatic credit card, bank transfer, and mailed check.
 
+![Churn Rate by Key Segments](reports/churn_by_segment.png)
+
+![Churn Rate by Tenure](reports/churn_by_tenure.png)
+
 ---
 
 ## 📈 Statistical Hypothesis Testing
+
+![Top Churn Drivers by Cramer's V](reports/cramers_v_drivers.png)
 
 ### Categorical Associations (Chi-Square & Cramér's V)
 
@@ -65,6 +71,10 @@ Exploratory data analysis, customer segmentation, and statistical hypothesis tes
 │   └── telco_customer_churn_cleaned.csv        # Cleaned dataset exported by notebook
 ├── notebooks/
 │   └── 01_data_inspection.ipynb                # Cleaning, EDA, segmentation & hypothesis tests
+├── reports/
+│   ├── churn_by_segment.png                    # Churn rate by Contract, Internet, Payment
+│   ├── churn_by_tenure.png                     # Churn rate across customer tenure buckets
+│   └── cramers_v_drivers.png                   # Effect size ranking (Cramér's V)
 ├── .gitignore
 ├── requirements.txt
 └── README.md
